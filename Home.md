@@ -3,5 +3,5 @@ This resource will guide you through setting up and using the starter pack to de
 
 ## Getting Started
 
-- [Setup Instructions](https://github.com/manucabral/RichPresencePlusDev/wiki/_new#)
+- [Setup Instructions](https://github.com/manucabral/RichPresencePlusDev/wiki/Setup-Instructions)
 Step-by-step guide on installing and configuring your development environment.
