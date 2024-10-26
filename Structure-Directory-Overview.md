@@ -1,4 +1,6 @@
 ## Folders
+> Documentation of this page is being written
+
 The directory consists of two folders.
 - [presences]() - Where the presences you will be developing are stored.
 - [rpp]() - Modules and functions that you can utilize to enhance your presence development.
