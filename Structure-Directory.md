@@ -1,9 +1,11 @@
-## Folders
-> Documentation of this page is being written
+
+# Folders
+We describe the components of the development directory and environment.
 
 The directory consists of two folders.
-- [presences]() - Where the presences you will be developing are stored.
 - [rpp]() - Modules and functions that you can utilize to enhance your presence development.
+- [presences]() - Where the presences you will be developing are stored.
+
 
 ## Presences
 Each presence to be developed is stored in separate folders, and each must be structured with at least the following files.
