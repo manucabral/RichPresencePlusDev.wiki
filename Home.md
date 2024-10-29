@@ -10,5 +10,5 @@ The documentation is still being created and may be incomplete. Please check bac
 Step-by-step guide on configuring your development environment.
 - [Structure/Directory](https://github.com/manucabral/RichPresencePlusDev/wiki/Structure-Directory) We describe the key components of the development directory and environment.
 - [Classes and Functions]() Explanation of the usable classes and functions.
-- [Web Presences]() - An overview of how to create and manage web presences, including necessary configurations and examples.
-- [Desktop Presences]() - Guidelines for developing desktop presences, detailing platform-specific considerations and implementation tips.
+- [Web Presences]() - How to create and manage web presences, including necessary configurations and examples.
+- [Desktop Presences]() - How to create and manage desktop presences, detailing platform-specific considerations and implementation tips.
