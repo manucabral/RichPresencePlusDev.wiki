@@ -1,4 +1,6 @@
 ## Prerequisites
+Step-by-step guide on configuring your development environment.
+
 Before you begin, ensure you have the following:
 - A Windows operating system.
 - A code editor (such as [Visual Studio Code](https://code.visualstudio.com/)) for editing your presences.
