@@ -1,1 +1,0 @@
-[Next page](https://github.com/manucabral/RichPresencePlusDev/wiki/Structure-Directory)
